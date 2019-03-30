@@ -1,3 +1,5 @@
+### Installation instructions
+Please follow these instructions to ensure you and your computer are rady for the workshop: [Installation instructions](https://github.com/plaisier-lab/mctb_single_cell_symposium/raw/master/handsOnSessionSetupGuide_MCTB_Symposium_4_5_2019.pdf)
 ### Workshop with Seurat agenda (4:30 - 8:30):
 The hands-on single cell RNA-seq (scRNA-seq) analysis training session will continue following the symposium in the same room.
 * **4:30 - 4:45** - Cellranger: Fastq to count matrix, _Nicholas Banovich_
