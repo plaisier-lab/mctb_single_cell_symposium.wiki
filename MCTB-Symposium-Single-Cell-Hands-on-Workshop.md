@@ -3,7 +3,7 @@
 ## Hands-on Single Cell Workshop
 The hands-on single cell RNA-seq (scRNA-seq) analysis training session will continue following the symposium in the same room.
 
-### Hands-on workshop with Seurat agenda (**4:30 - 8:30**):
+### Hands-on workshop with Seurat agenda (4:30 - 8:30):
 * **4:30 - 4:45** Cellranger: Fastq to count matrix, _Nicholas Banovich_
 * **4:45 - 5:00** [Getting Acquainted with R](https://github.com/plaisier-lab/mctb_single_cell_symposium/raw/master/2_GettingAcquaintedWithR.R), _Christopher Plaisier_
 * **5:00 - 5:30** [Seurat: basics](https://github.com/plaisier-lab/mctb_single_cell_symposium/raw/master/3_Seurat_basics.R), _Christopher Plaisier_
