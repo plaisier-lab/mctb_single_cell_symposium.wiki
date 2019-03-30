@@ -1,6 +1,4 @@
-<img src='https://mctb.engineering.asu.edu/wp-content/uploads/2019/02/Asset-1.png' alt='MCTB Symposium' width=300>
-
-## Molecular, Cellular and Tissue Bioengineering Symposium 2019: Single Cell Technologies from Method Development to Application
+## MCTB Symposium 2019: Single Cell Technologies from Method Development to Application
 
 ## Hands-on Single Cell Workshop
 The hands-on single cell RNA-seq (scRNA-seq) analysis training session will continue following the symposium in the same room.
