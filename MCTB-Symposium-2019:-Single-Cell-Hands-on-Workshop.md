@@ -4,7 +4,7 @@ The hands-on single cell RNA-seq (scRNA-seq) analysis training session will cont
 * **4:45 - 5:00** [Getting Acquainted with R](https://github.com/plaisier-lab/mctb_single_cell_symposium/raw/master/2_GettingAcquaintedWithR.R), _Christopher Plaisier_
 * **5:00 - 5:30** [Seurat: basics](https://github.com/plaisier-lab/mctb_single_cell_symposium/raw/master/3_Seurat_basics.R), _Christopher Plaisier_
 * **5:30 - 6:00** [Seurat: clustering](https://github.com/plaisier-lab/mctb_single_cell_symposium/raw/master/4_Seurat_clustering.R), _Nicholas Banovich_
-* **6:00 - 6:40** Dinner
+* **6:00 - 6:40** Dinner (Provided for participants)
 * **6:40 - 7:10** [Seurat: training classifier and applying to new data](https://github.com/plaisier-lab/mctb_single_cell_symposium/raw/master/5_Seurat_training_classifier_application_new_data.R), _Christopher Plaisier_
 * **7:10 - 7:40** [Seurat: visualization](https://github.com/plaisier-lab/mctb_single_cell_symposium/raw/master/6_Seurat_visualization.R), _Nicholas Banovich_
 * **7:40 - 7:50** Break
