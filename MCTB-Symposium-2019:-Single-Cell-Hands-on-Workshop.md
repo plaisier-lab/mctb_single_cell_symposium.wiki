@@ -1,5 +1,3 @@
-## MCTB Symposium 2019: Single Cell Technologies from Method Development to Application
-
 ### Hands-on workshop with Seurat agenda (4:30 - 8:30):
 The hands-on single cell RNA-seq (scRNA-seq) analysis training session will continue following the symposium in the same room.
 * **4:30 - 4:45** Cellranger: Fastq to count matrix, _Nicholas Banovich_
