@@ -1,1 +1,23 @@
-Welcome to the mctb_single_cell_symposium wiki!
+### Installation instructions
+Please follow these instructions to ensure you and your computer are rady for the workshop:
+* [Installation instructions](https://github.com/plaisier-lab/mctb_single_cell_symposium/raw/master/handsOnSessionSetupGuide_MCTB_Symposium_4_5_2019.pdf)
+### R Resources
+In case you need to brush up on your R skills here are some good resources:
+* [RStudio Support](https://support.rstudio.com/hc/en-us)
+* [Basic R Cheat Sheet](https://sites.ualberta.ca/~ahamann/teaching/renr690/R_Cheat_Data.pdf)
+* [RStudio Cheat Sheets](https://www.rstudio.com/resources/cheatsheets/)
+* [Basic R Tutorial](http://www.cyclismo.org/tutorial/R/) 
+* [R codeschool](http://tryr.codeschool.com/)
+
+### Workshop with Seurat agenda (4:30 - 8:30):
+The hands-on single cell RNA-seq (scRNA-seq) analysis training session will continue following the symposium in the same room.
+* **4:30 - 4:45** - Cellranger: Fastq to count matrix, _Nicholas Banovich_
+* **4:45 - 5:00** - [Getting Acquainted with R](https://github.com/plaisier-lab/mctb_single_cell_symposium/raw/master/2_GettingAcquaintedWithR.R), _Christopher Plaisier_
+* **5:00 - 5:30** - [Seurat: basics](https://github.com/plaisier-lab/mctb_single_cell_symposium/raw/master/3_Seurat_basics.R), _Christopher Plaisier_
+* **5:30 - 6:00** - [Seurat: clustering](https://github.com/plaisier-lab/mctb_single_cell_symposium/raw/master/4_Seurat_clustering.R), _Nicholas Banovich_
+* **6:00 - 6:40** - Dinner (Provided for participants)
+* **6:40 - 7:10** - [Seurat: training classifier and applying to new data](https://github.com/plaisier-lab/mctb_single_cell_symposium/raw/master/5_Seurat_training_classifier_application_new_data.R), _Christopher Plaisier_
+* **7:10 - 7:40** - [Seurat: visualization](https://github.com/plaisier-lab/mctb_single_cell_symposium/raw/master/6_Seurat_visualization.R), _Nicholas Banovich_
+* **7:40 - 7:50** - Break
+* **7:50 - 8:20** - [Combining scRNA-seq datasets](https://github.com/plaisier-lab/mctb_single_cell_symposium/raw/master/7_Seurat_combining_scRNA_seq_datasets.R), _Nicholas Banovich_
+* **8:20 - 8:30** - Wrap-up
