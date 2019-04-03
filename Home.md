@@ -1,3 +1,4 @@
+## MCTB Symposium 2019: Single Cell Hands on Workshop
 ### Installation instructions
 Please follow these instructions to ensure you and your computer are rady for the workshop:
 * [Installation instructions](https://github.com/plaisier-lab/mctb_single_cell_symposium/raw/master/handsOnSessionSetupGuide_MCTB_Symposium_4_5_2019.pdf)
