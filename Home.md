@@ -2,6 +2,7 @@
 ### Installation instructions
 Please follow these instructions to ensure you and your computer are rady for the workshop:
 * [Installation instructions](https://github.com/plaisier-lab/mctb_single_cell_symposium/raw/master/handsOnSessionSetupGuide_MCTB_Symposium_4_5_2019.pdf)
+* [Workaround for issues with installation due to hdf5r](https://github.com/plaisier-lab/mctb_single_cell_symposium/wiki/Seurat-hdf5r-installation-issues)
 ### R Resources
 In case you need to brush up on your R skills here are some good resources:
 * [RStudio Support](https://support.rstudio.com/hc/en-us)
