@@ -3,6 +3,11 @@
 Please follow these instructions to ensure you and your computer are rady for the workshop:
 * [Installation instructions](https://github.com/plaisier-lab/mctb_single_cell_symposium/raw/master/handsOnSessionSetupGuide_MCTB_Symposium_4_5_2019.pdf)
 * [Workaround for issues with Seurat installation due to hdf5r](https://github.com/plaisier-lab/mctb_single_cell_symposium/wiki/Seurat-hdf5r-installation-issues)
+### Data and code for workshop
+Please download the following zip file (available noon on Thursday 4/4/2019):
+* [Data and code for workshop (.zip)]()
+
+Unzip the file into a folder where you want to run your analysis. It contains a folder that houses all the data and code for our workshop on Friday.
 ### R Resources
 In case you need to brush up on your R skills here are some good resources:
 * [RStudio Support](https://support.rstudio.com/hc/en-us)
