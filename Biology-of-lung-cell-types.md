@@ -5,6 +5,7 @@ The lungs are part of the lower respiratory tract that begins at the trachea and
 
 <img src="https://github.com/plaisier-lab/mctb_single_cell_symposium/raw/master/lung_cellTypes_2.jpg" />
 
+### Cell types in lung
 * **Fibroblast** - in the interstitial space, can be myofibroblast or other varieties
 * **Secretory**
     * **Alveolar Type I** (AT1, AECI) - flat cells lining the alveolar walls
