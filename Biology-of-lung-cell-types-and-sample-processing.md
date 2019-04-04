@@ -25,5 +25,7 @@ The lungs are part of the lower respiratory tract that begins at the trachea and
 
 ### Processing samples
 
+Biopsies from primary tissue are obtained from patients with IPF (explant) and healthy controls (organ donors for research). Samples are kept on ice and processed without freezing by desegregating the solid tissue into a single cell suspension. Single cell libraries are obtained using the 10X genomics platform. 
+
 **Figure 3**. Lung processing
 <img src="https://github.com/plaisier-lab/mctb_single_cell_symposium/raw/master/lung_processing.png" />
