@@ -5,7 +5,7 @@ Please follow these instructions to ensure you and your computer are rady for th
 * [Workaround for issues with Seurat installation due to hdf5r](https://github.com/plaisier-lab/mctb_single_cell_symposium/wiki/Seurat-hdf5r-installation-issues)
 ### Data and code for workshop
 Please download the following zip file (available noon on Thursday 4/4/2019):
-* [Data and code for workshop (.zip)](https://bit.ly/2I7acVf)
+* [Data and code for workshop (.zip)](https://bit.ly/2I7acVf) - This will open up the zip file in GoogleDrive. To download please click the download button which looks like a downward facing arrow on the upper right of the webpage. Then click the "Download anyway button".
 
 Unzip the file into a folder where you want to run your analysis. It contains a folder that houses all the data and code for our workshop on Friday.
 ### R Resources
