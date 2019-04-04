@@ -26,4 +26,4 @@ The lungs are part of the lower respiratory tract that begins at the trachea and
 ### Processing samples
 
 **Figure 3**. Lung processing
-<img src="https://github.com/plaisier-lab/mctb_single_cell_symposium/raw/master/lung_processing.png" width="800" />
+<img src="https://github.com/plaisier-lab/mctb_single_cell_symposium/raw/master/lung_processing.png" />
