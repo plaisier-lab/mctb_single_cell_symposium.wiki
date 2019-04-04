@@ -17,7 +17,9 @@ In case you need to brush up on your R skills here are some good resources:
 * [R codeschool](http://tryr.codeschool.com/)
 
 ### Workshop with Seurat agenda (4:30 - 8:30):
-The hands-on single cell RNA-seq (scRNA-seq) analysis training session will continue following the symposium in the same room. We will use data generated from human lung samples, and [here is a short description](https://github.com/plaisier-lab/mctb_single_cell_symposium/wiki/Biology-of-Lung-Cell-Types) of the cell types we would expect to see.
+The hands-on single cell RNA-seq (scRNA-seq) analysis training session will continue following the symposium in the same room.
+
+[Short intro to cell types we expect to see in human lung samples used in the workshop.](https://github.com/plaisier-lab/mctb_single_cell_symposium/wiki/Biology-of-lung-cell-types)
 
 * **4:30 - 4:45** - Cellranger: Fastq to count matrix, _Nicholas Banovich_
 * **4:45 - 5:00** - [Getting Acquainted with R](https://github.com/plaisier-lab/mctb_single_cell_symposium/raw/master/2_GettingAcquaintedWithR.R), _Christopher Plaisier_
