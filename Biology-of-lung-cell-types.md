@@ -22,3 +22,6 @@ The lungs are part of the lower respiratory tract that begins at the trachea and
 **Figure 2**. Overall lung cell type diagram.
 
 <img src="https://github.com/plaisier-lab/mctb_single_cell_symposium/raw/master/lung_cellTypes.jpg" width="600" />
+
+### Processing samples
+< img src="https://github.com/plaisier-lab/mctb_single_cell_symposium/raw/master/lung_processing.png" />
