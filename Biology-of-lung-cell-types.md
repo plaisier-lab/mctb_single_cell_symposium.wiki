@@ -11,10 +11,12 @@ The lungs are part of the lower respiratory tract that begins at the trachea and
     * **Alveolar Type I** (AT1, AECI) - flat cells lining the alveolar walls
     * **Alveolar Type II** (AT2, AECII) - contain secretory granular organelles
     * **Club** (Clara, bronchiolar exocrine) - dome-shaped cells with microvilli, secrete glycosaminoglycans to protect bronchiole lining
-* **Ciliated** - 
+* **Ciliated** - sweep debris out of lung
 * **Endothelial** - cells from vasculature in the lung
 * **Myeloid** - immune cells, monocytes, macrophages, etc.
     * **CD14+ monocytes** (typically)
+* **CD4/8 T cells and NK cells** - immune cells
+* **B cells** - immune cells
 
 
 **Figure 2**. Overall lung cell type diagram.
