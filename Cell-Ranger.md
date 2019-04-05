@@ -9,5 +9,5 @@ This is an example of the code used to perform Cell Ranger count on the Lung dat
 cellranger count --id=IPF_Lung1_HWYTFBBXX \
                  --transcriptome=/home/refdata-cellranger-GRCh38-1.2.0 \
                  --fastqs=/scratch/10x_fastq/Fastqs \
-                 --sample=IPF_Lung1_HWYTFBBXX \
+                 --sample=Lung1 \
                  --expect-cells=1716 --chemistry=fiveprime```
