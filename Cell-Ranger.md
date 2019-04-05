@@ -1,7 +1,8 @@
-Below are links to the main Cell Ranger landing page and Cell Ranger count - the analysis tool to generate expression matrices for 10X Genomics scRNA-seq data.
+Below are links to the main Cell Ranger landing page, mkfastq (the tool to perform BCL conversion), and count (the tool to generate expression matrices for 10X Genomics scRNA-seq data).
 
 * [Cell Ranger](https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/latest/what-is-cell-ranger)
-    * [Cell Ranger Count](https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/latest/using/count)
+    * [Cell Ranger mkfastq](https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/latest/using/mkfastq#fastq_output)
+    * [Cell Ranger count](https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/latest/using/count)
 
 This is an example of the code used to perform Cell Ranger count on the Lung data that will be used in the workshop. 
 
