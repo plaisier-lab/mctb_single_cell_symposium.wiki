@@ -1,8 +1,13 @@
+Below are links to the main Cell Ranger landing page and Cell Ranger count - the analysis tool to generate expression matrices for 10X Genomics scRNA-seq data.
 
+* [Cell Ranger](https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/latest/what-is-cell-ranger)
+    * [Cell Ranger Count](https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/latest/using/count)
+
+This is an example of the code used to perform Cell Ranger count on the Lung data that will be used in the workshop.
 
 ```bash
 cellranger count --id=IPF_Lung1_HWYTFBBXX \
                  --transcriptome=/home/refdata-cellranger-GRCh38-1.2.0 \
-                 --fastqs=/scratch/agutierrez/10x_fastq/Fastqs \
+                 --fastqs=/scratch/10x_fastq/Fastqs \
                  --sample=IPF_Lung1_HWYTFBBXX \
                  --expect-cells=1716 --chemistry=fiveprime```
