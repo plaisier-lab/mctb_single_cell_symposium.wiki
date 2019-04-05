@@ -5,7 +5,7 @@ Below are links to the main Cell Ranger landing page and Cell Ranger count - the
 
 This is an example of the code used to perform Cell Ranger count on the Lung data that will be used in the workshop. 
 
-**--id** must match the prefix of your fastq file
+**--id** must match the prefix of your fastq file \n
 **--sample** sets the name of the output folder
 
 ```bash
