@@ -10,4 +10,5 @@
 * [Comparison of single-cell trajectory inference methods – paper comparing these methods](https://www.biorxiv.org/content/biorxiv/early/2018/03/05/276907.full.pdf)
 
 ## Reviews of scRNA-seq
-* 
+* [The Technology and Biology of Single-Cell RNA Sequencing](https://www.sciencedirect.com/science/article/pii/S1097276515002610?via%3Dihub)
+* [Single-cell RNA sequencing technologies and bioinformatics pipelines](https://www.nature.com/articles/s12276-018-0071-8)
