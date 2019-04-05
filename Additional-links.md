@@ -2,7 +2,7 @@
 * [10X general guide for cell preparation](https://support.10xgenomics.com/single-cell-gene-expression/index/doc/demonstrated-protocol-single-cell-protocols-cell-preparation-guide
 )
 * [Published methods for tons of tissue types](http://www.worthington-biochem.com/tissuedissociation/default.html)
-* [Miltenyi (Company that sells dissociation machines and reagent](https://www.miltenyibiotec.com/US-en/)
+* [Miltenyi (Company that sells dissociation machines and reagent)](https://www.miltenyibiotec.com/US-en/)
 
 ## Tools
 * [scRNA-tools](https://www.scrna-tools.org/)
